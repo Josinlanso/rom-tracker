@@ -2,7 +2,7 @@
 
 A lightweight, browser-based dashboard for recording and tracking joint range-of-motion (ROM) measurements during rehabilitation. It runs as a single HTML file, with no installation, backend or external libraries.
 
-**Live demo:** https://YOUR-USERNAME.github.io/rom-tracker/
+**Live demo:** https://github.com/Josinlanso/rom-tracker/
 
 ## Overview
 
